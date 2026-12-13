@@ -47,6 +47,18 @@ export const resume: Resume = {
     { name: '6ev', url: 'https://uat.6ev.dev/', kind: 'Company website', status: 'Staging', logo: logo('6ev-logo.png') },
   ],
 
+  // Things built in my own time. Same row style as the client sites.
+  sideProjects: [
+    {
+      name: 'WeGame Portal',
+      url: 'https://wegame-portal.vercel.app/store',
+      kind: 'Game store mockup with cart, search and login · Next.js, Redux Toolkit, PWA',
+      status: 'Live',
+      logo: logo('wegame-logo.svg'),
+      logoTone: 'dark',
+    },
+  ],
+
   experience: [
     {
       role: 'Frontend Developer',

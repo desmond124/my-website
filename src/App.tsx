@@ -4,6 +4,7 @@ import { Education } from './components/Education';
 import { Experience } from './components/Experience';
 import { Hero } from './components/Hero';
 import { Nav } from './components/Nav';
+import { SideProjects } from './components/SideProjects';
 import { Skills } from './components/Skills';
 import { Work } from './components/Work';
 import { resume } from './data/resume';
@@ -20,6 +21,7 @@ export default function App() {
         <About />
         <Experience />
         <Work />
+        <SideProjects />
         <Skills />
         <Education />
         <Contact />

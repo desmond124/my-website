@@ -3,6 +3,7 @@ import { resume } from '../data/resume';
 const LINKS = [
   { href: '#experience', label: 'Experience' },
   { href: '#work', label: 'Client sites' },
+  { href: '#side-projects', label: 'Side projects' },
   { href: '#skills', label: 'Skills' },
   { href: '#contact', label: 'Contact' },
 ];
