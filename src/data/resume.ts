@@ -15,7 +15,7 @@ export const resume: Resume = {
   cvUrl: asset('resume.pdf'),
 
   links: [
-    { label: 'GitHub', url: 'https://github.com/desmondkoo8068' },
+    { label: 'GitHub', url: 'https://github.com/desmond124' },
     { label: 'Behance', url: 'https://www.behance.net/desmondkoo' },
     { label: 'LinkedIn', url: '' }, // add your LinkedIn URL (empty = hidden)
   ],
